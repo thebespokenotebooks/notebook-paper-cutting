@@ -1,0 +1,18 @@
+file,field,type,unit,definition
+geometry.csv,stock_w_mm,integer,mm,Source width
+geometry.csv,stock_h_mm,integer,mm,Source height
+geometry.csv,guard_mm,integer,mm,Geometric guard per edge on the whole sheet
+geometry.csv,cases,integer,cases,Number of input configurations in the cell
+geometry.csv,grid_gain,integer,cases,Guillotine yield exceeds both uniform grid yields
+geometry.csv,split_gain,integer,cases,Guillotine yield exceeds best single-partition count
+geometry.csv,area_bound_hit,integer,cases,Guillotine yield equals integer area bound
+geometry.csv,comparisons,integer,pairs,Directed adjacent comparisons
+geometry.csv,drops,integer,pairs,Guillotine count decreases
+geometry.csv,drops10,integer,pairs,Guillotine count falls at least 10 percent from the starting count
+fit.csv,trim_w_mm,integer,mm,Finished width
+fit.csv,trim_h_mm,integer,mm,Finished height
+fit.csv,guard_mm,integer,mm,Geometric guard per edge on the whole sheet
+fit.csv,blanks,integer,pieces,Whole-sheet guillotine yield on 889 by 1194 mm
+fit.csv,fits,integer,binary,Separate factory quarter-sheet layout fits if 1
+fit.csv,tested,integer,settings,Configurations assessed at this trim
+fit.csv,selected,integer,settings,Configurations using the quarter-sheet option at least once
