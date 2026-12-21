@@ -1,0 +1,5 @@
+# Preserve the exact bytes checked by the Zenodo manifest, including on Windows.
+release/** -text
+*.png binary
+/README.md text eol=lf
+/CITATION.cff text eol=lf

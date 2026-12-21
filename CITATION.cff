@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+type: dataset
+message: "Please cite the archived dataset on Zenodo when using these grouped results."
+title: "Geometric cutting yields for notebook leaves and the limits of a quarter-sheet layout"
+authors:
+  - name: "苍南县晶达工艺品有限公司"
+    alias: "Cangnan County Jingda Arts & Crafts Co., Ltd."
+    city: Wenzhou
+    region: Zhejiang
+    country: CN
+    website: "https://thebespokenotebooks.com/"
+version: "1.0.0"
+date-released: "2026-12-21"
+doi: "10.5281/zenodo.25471837"
+url: "https://zenodo.org/records/25471837"
+license: CC-BY-4.0
+keywords:
+  - guillotine cutting
+  - rectangular packing
+  - paper yield
+  - notebook manufacturing
+  - print imposition
+abstract: >-
+  Grouped results for five paper sizes and three edge guards, with a separate
+  two-width check from a factory planning application. These are computational
+  comparisons. The MIT license applies separately to the verification script.
