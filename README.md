@@ -46,6 +46,8 @@ The manufacturer uses its own production planning algorithm. Each width was test
 
 The design gives each setting equal weight. Adjacent comparisons share endpoints. The results cannot estimate order frequencies, finished prices, actual scrap or accepted factory output. Paper grain, additional trimming, gripper clearances and folding requirements can constrain a real job.
 
+The [illustrated cutting example](https://thebespokenotebooks.com/research/notebook-paper-cutting.html) shows why the last row no longer fits at 143 mm and lets you compare sheet counts for three quantities.
+
 ## Reproduce the calculations
 
 Run from the repository root using Python 3.10 or later. The verification program uses only the standard library and works offline.
